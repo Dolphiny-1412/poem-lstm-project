@@ -1,0 +1,57 @@
+{
+  "best_epoch": 2,
+  "test_loss": 4.977602144291246,
+  "test_perplexity": 145.1259729609082,
+  "test_next_word_acc": 0.21879892641467233,
+  "unigram_test_perplexity": 235.4160651375989,
+  "val_loss_at_best": 4.999329288726323,
+  "vocab": 6000,
+  "params": 2705264,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.78388881563852,
+      "val_loss": 5.116240875797969,
+      "val_acc": 0.1991815674762032
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.295705570444009,
+      "val_loss": 4.999329288726323,
+      "val_acc": 0.2167956587492216
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.427216020786624,
+      "val_loss": 5.0742608172943795,
+      "val_acc": 0.2190196601725825
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.196952839656619,
+      "val_loss": 5.044251168646981,
+      "val_acc": 0.21848589983097588
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.1837821213799167,
+      "val_loss": 5.250069542463941,
+      "val_acc": 0.22035406102659905
+    }
+  ],
+  "split": {
+    "train_poems": 459,
+    "val_poems": 57,
+    "test_poems": 57
+  },
+  "args": {
+    "epochs": 12,
+    "seq": 20,
+    "vocab": 6000,
+    "emb": 128,
+    "hid": 256,
+    "drop": 0.4,
+    "stride": 2,
+    "seed": 0
+  }
+}
