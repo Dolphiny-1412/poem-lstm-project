@@ -1,57 +1,130 @@
 {
-  "best_epoch": 2,
-  "test_loss": 4.977602144291246,
-  "test_perplexity": 145.1259729609082,
-  "test_next_word_acc": 0.21879892641467233,
-  "unigram_test_perplexity": 235.4160651375989,
-  "val_loss_at_best": 4.999329288726323,
-  "vocab": 6000,
-  "params": 2705264,
-  "history": [
-    {
-      "epoch": 1,
-      "train_loss": 5.78388881563852,
-      "val_loss": 5.116240875797969,
-      "val_acc": 0.1991815674762032
-    },
-    {
-      "epoch": 2,
-      "train_loss": 5.295705570444009,
-      "val_loss": 4.999329288726323,
-      "val_acc": 0.2167956587492216
-    },
-    {
-      "epoch": 3,
-      "train_loss": 4.427216020786624,
-      "val_loss": 5.0742608172943795,
-      "val_acc": 0.2190196601725825
-    },
-    {
-      "epoch": 4,
-      "train_loss": 4.196952839656619,
-      "val_loss": 5.044251168646981,
-      "val_acc": 0.21848589983097588
-    },
-    {
-      "epoch": 5,
-      "train_loss": 3.1837821213799167,
-      "val_loss": 5.250069542463941,
-      "val_acc": 0.22035406102659905
-    }
-  ],
+  "corpus": "Project Gutenberg poetry (biglam/gutenberg-poetry-corpus, CC0-1.0); 320 books chosen with seed 0 of 1,191",
   "split": {
-    "train_poems": 459,
-    "val_poems": 57,
-    "test_poems": 57
+    "train_books": 256,
+    "val_books": 32,
+    "test_books": 32,
+    "train_words": 5995441
   },
-  "args": {
-    "epochs": 12,
-    "seq": 20,
+  "model": {
     "vocab": 6000,
+    "seq": 20,
     "emb": 128,
     "hid": 256,
+    "layers": 1,
+    "params": 2705264
+  },
+  "seed": 0,
+  "torch": "2.14.1+cpu",
+  "unigram_test_perplexity": 242.87200477524976,
+  "eval_windows": {
+    "val": 25000,
+    "test": 60000
+  },
+  "first_version_recipe": {
+    "what": "constant learning rate, loss only on the last word of each window",
     "drop": 0.4,
-    "stride": 2,
-    "seed": 0
+    "best_epoch": 3,
+    "words_seen": 3200000,
+    "test_loss": 5.055908969116211,
+    "test_perplexity": 156.94712561706464,
+    "test_next_word_acc": 0.21891666666666668,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 5.676200004577637,
+        "val_loss": 5.311283485565186,
+        "val_acc": 0.18996,
+        "lr": 0.002
+      },
+      {
+        "epoch": 2,
+        "train_loss": 5.296890266418457,
+        "val_loss": 5.196268640136719,
+        "val_acc": 0.21048,
+        "lr": 0.002
+      },
+      {
+        "epoch": 3,
+        "train_loss": 5.197727407455444,
+        "val_loss": 5.11919598449707,
+        "val_acc": 0.21436,
+        "lr": 0.002
+      },
+      {
+        "epoch": 4,
+        "train_loss": 4.559026695020271,
+        "val_loss": 5.215403080291748,
+        "val_acc": 0.21876,
+        "lr": 0.002
+      },
+      {
+        "epoch": 5,
+        "train_loss": 4.537114009857178,
+        "val_loss": 5.1759119017028805,
+        "val_acc": 0.2152,
+        "lr": 0.002
+      }
+    ]
+  },
+  "this_version": {
+    "what": "loss at every position, AdamW, warmup + cosine decay, early stopping on validation loss",
+    "drop": 0.45,
+    "best_epoch": 7,
+    "words_seen": 5120000,
+    "test_loss": 4.786828678131103,
+    "test_perplexity": 119.92045861534132,
+    "test_next_word_acc": 0.23291666666666666,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 5.873735303878784,
+        "val_loss": 5.082360693359375,
+        "val_acc": 0.20356,
+        "lr": 0.001972824359101748
+      },
+      {
+        "epoch": 2,
+        "train_loss": 4.964553495966287,
+        "val_loss": 4.938407874450683,
+        "val_acc": 0.21312,
+        "lr": 0.0018111395111381214
+      },
+      {
+        "epoch": 4,
+        "train_loss": 4.554046411514282,
+        "val_loss": 4.853471937561035,
+        "val_acc": 0.22888,
+        "lr": 0.001175804348795345
+      },
+      {
+        "epoch": 5,
+        "train_loss": 4.419523296586002,
+        "val_loss": 4.84644378692627,
+        "val_acc": 0.23104,
+        "lr": 0.0008091783687825971
+      },
+      {
+        "epoch": 6,
+        "train_loss": 4.32235945659469,
+        "val_loss": 4.84305626159668,
+        "val_acc": 0.23292,
+        "lr": 0.0004915422658382325
+      },
+      {
+        "epoch": 7,
+        "train_loss": 4.258639728209101,
+        "val_loss": 4.842893780517578,
+        "val_acc": 0.23312,
+        "lr": 0.00027640290453276225
+      },
+      {
+        "epoch": 8,
+        "train_loss": 4.2216301443107636,
+        "val_loss": 4.844257920379639,
+        "val_acc": 0.23352,
+        "lr": 0.00020000123028281682
+      }
+    ]
   }
 }

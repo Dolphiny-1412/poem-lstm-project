@@ -1,21 +1,46 @@
-Real, unedited output of the best checkpoint. Temperature 0.8, sampled once per seed.
+Real, unedited output of each best checkpoint. Temperature 0.8, sampled once per seed.
+
+== This version's recipe (test perplexity 119.9) ==
+
 
 Seed: 'Love is a thing that'
-love is a thing that from whose
-and is the water of his brow,
-and passing, when that at,
-who archer my scream
+love is a thing that he came
+to the time and in the sword,
+and heav'n, not as he a most chief?
+no
 
 Seed: 'Upon the silent night'
-upon the silent night by around,
-and eagle the tide lover of thee,
-what, at whut which and learn
-her tyranny that
+upon the silent night;
+the day and watched the children bird,
+and long far, or monument in the brook
+to buy the
 
 Seed: 'My heart remembers'
-my heart remembers,
+my heart remembers
+and the shadows of the river
+that in the hollow, and still the little smile the bird;
+how to
 
- when to in your love in the wall of,
-for so, her spirit in sucked fire most 
+== The first version's recipe (test perplexity 156.9) ==
 
+
+Seed: 'Love is a thing that'
+love is a thing that,
+
+ a night,
+to me.
+she that men, a dream and the sun.
+to mother
+
+Seed: 'Upon the silent night'
+upon the silent night.
+and the sun must, and hark in a eye.
+the noise 'and you.
+and on one her
+
+Seed: 'My heart remembers'
+my heart remembers
+and the third and a silent, and the dying is,
+she are, in or at pass.
+and
 

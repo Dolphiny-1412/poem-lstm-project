@@ -23,3 +23,11 @@ logs/
 ckpt.pt
 poetry.csv
 all.csv
+
+# data, checkpoints and run artefacts
+ckpt_*.pt
+prep_*.pkl
+*.parquet
+results_*.json
+samples_*.txt
+loss_curve_*.png
